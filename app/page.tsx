@@ -26,7 +26,7 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="brand" href="#" aria-label="Paaji and Pixels home"><span className="brand-mark">✣</span><span>Paaji <i>&</i> Pixels<span className="reg">®</span></span></a>
+        <a className="brand" href="#" aria-label="Paaji & Pixels home"><img src="/paaji-pixels-wordmark.svg" alt="Paaji & Pixels" /></a>
         <nav className="desktop-nav" aria-label="Main navigation">
           <a className="active" href="#home">Home</a><a href="#services">Services <span>⌄</span></a><a href="#industries">Industries <span>⌄</span></a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
         </nav>
@@ -68,7 +68,7 @@ export default function Home() {
 
       <section className="contact-cta" id="contact"><div><span className="section-kicker">CHALO, LET’S MAKE SOMETHING HAPPEN</span><h2>Oye! Ready to<br/><em>grow your brand?</em></h2></div><p>Bring your big idea, your business challenge or just a little curiosity. We’ll bring the chai-level conversation and a plan to move forward.</p><a className="button button-coral" href="mailto:hello@paajiandpixels.com">Let’s talk business <span>↗</span></a><span className="cta-spark">✳</span></section>
 
-      <footer className="footer"><a className="brand" href="#"><span className="brand-mark">✣</span><span>Paaji <i>&</i> Pixels<span className="reg">®</span></span></a><p>Desi roots. Digital moves.</p><div className="footer-links"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div><small>© {new Date().getFullYear()} Paaji & Pixels. Made with a little extra Paaji energy.</small></footer>
+      <footer className="footer"><a className="brand" href="#" aria-label="Paaji & Pixels home"><img src="/paaji-pixels-wordmark.svg" alt="Paaji & Pixels" /></a><p>Desi roots. Digital moves.</p><div className="footer-links"><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div><small>© {new Date().getFullYear()} Paaji & Pixels. Made with a little extra Paaji energy.</small></footer>
     </main>
   );
 }
