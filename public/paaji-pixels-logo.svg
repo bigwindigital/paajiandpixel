@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" role="img" aria-labelledby="title desc">
+<title id="title">Paaji &amp; Pixels</title><desc id="desc">Paaji &amp; Pixels brand wordmark with the tagline Marketing di tension... Paaji Sambhal Lenge.</desc>
+<g fill="#35104F" font-family="Outfit,Arial Black,Arial,sans-serif" font-weight="900" font-style="italic" letter-spacing="-8">
+<text x="18" y="132" font-size="112">Paaji</text>
+<text x="476" y="132" font-size="112">Pixels</text>
+</g>
+<circle cx="237" cy="25" r="15" fill="#FF655C"/><circle cx="287" cy="25" r="15" fill="#FF655C"/>
+<rect x="344" y="28" width="118" height="110" rx="18" fill="#FF655C"/>
+<text x="365" y="117" fill="#FFF7EF" font-family="Outfit,Arial,sans-serif" font-size="100" font-weight="800">&amp;</text>
+<path d="M32 151 Q170 111 310 151" fill="none" stroke="#FF655C" stroke-width="12" stroke-linecap="round"/>
+<rect x="848" y="18" width="42" height="42" rx="9" fill="#FF655C"/><rect x="824" y="53" width="25" height="25" rx="6" fill="#35104F"/>
+<g fill="#35104F" font-family="Outfit,Arial,sans-serif" font-size="37" font-style="italic" font-weight="800" text-anchor="middle">
+<text x="460" y="207">Marketing di tension... Paaji Sambhal Lenge.</text>
+</g>
+<path d="M24 191h70 M826 191h70" stroke="#FF655C" stroke-width="7" stroke-linecap="round"/>
+</svg>
